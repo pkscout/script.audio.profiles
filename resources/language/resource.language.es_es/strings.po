@@ -2,14 +2,14 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2026-04-04 09:13+0000\n"
+"PO-Revision-Date: 2026-12-20 11:29+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-scripts/script-audio-profiles/es_es/>\n"
 "Language: es_es\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Save audio profile and easily switch between them."
@@ -73,11 +73,11 @@ msgstr "Incluir ajustes de visualización"
 
 msgctxt "#32013"
 msgid "Includes Settings"
-msgstr "Incluye ajustes"
+msgstr "Incluye Ajustes"
 
 msgctxt "#32014"
 msgid "Auto Switch"
-msgstr "Interruptor automático"
+msgstr "Interruptor Automático"
 
 msgctxt "#32015"
 msgid "Show audio profile select menu on media playback"
@@ -97,7 +97,7 @@ msgstr "Notificaciones"
 
 msgctxt "#32021"
 msgid "Profile for GUI"
-msgstr "Perfil de la interfaz gráfica de usuario"
+msgstr "Perfil de la Interfaz Gráfica de Usuario"
 
 msgctxt "#32022"
 msgid "Profile for movies"
@@ -165,7 +165,7 @@ msgstr "Otro"
 
 msgctxt "#32038"
 msgid "Profile for KODI Start/Wakeup (Default)"
-msgstr "Perfil para el Inicio/Reactivación de KODI (predeterminado)"
+msgstr "Perfil para el Inicio/Reactivación de KODI (Por Defecto)"
 
 msgctxt "#32039"
 msgid " Delay before close"
@@ -213,7 +213,7 @@ msgstr "Por número de canales"
 
 msgctxt "#32050"
 msgid "Menu Options"
-msgstr "Opciones de menú"
+msgstr "Opciones de Menú"
 
 msgctxt "#32051"
 msgid "Profile 5"
@@ -265,7 +265,7 @@ msgstr "Nombre de perfil 10"
 
 msgctxt "#32063"
 msgid "Codec Detection"
-msgstr "Detección de códec"
+msgstr "Detección de Códec"
 
 msgctxt "#32064"
 msgid "Profile for AC3"
